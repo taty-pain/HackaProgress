@@ -13,6 +13,16 @@ It uses a Python Flask backend that connects to Hackatime and saves your goal in
 
 ## Getting Started
 
+### Docker Method
+Step 1. Get your Hackatime API key, you can find it here:https://hackatime.hackclub.com/my/settings/setup
+Step 2. Install docker: go to https://www.docker.com/ for help
+Step 3. Clone the repo and set up your `.env` file
+1. run git clone https://github.com/taty-pain/HackaProgress.git
+2. cd HackaProgress
+3. Open .env with your code editor and paste your real Hackatime API key
+Step 4. Build the dockere image: docker build -t hackaprogress .
+Step 5. Run the docker file: docker run -p 5000:5000 hackaprogress
+
 ### Dependencies
 
 1. Python 3.10 or newer
